@@ -8,3 +8,9 @@
 <img width="1258" alt="스크린샷 2022-04-08 오전 9 13 43" src="https://user-images.githubusercontent.com/97999909/162339632-10ee6b05-bd1b-4d56-b41f-aa05919b64a2.png">
 
 
+# 04.14
+- 메인페이지 레이아웃 구성 및 연결 구현
+- 갤러리 페이지 정렬 수정중
+<img src="https://user-images.githubusercontent.com/97999909/163496462-e01dd346-9605-4e9b-8980-7034fd09e14d.png">
+<img width="1271" alt="스크린샷 2022-04-15 오전 9 27 53" src="https://user-images.githubusercontent.com/97999909/163497057-a94b04b7-f9ad-4f9d-8602-4d8dd26b72be.png">
+
