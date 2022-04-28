@@ -16,3 +16,7 @@
 <img src="https://user-images.githubusercontent.com/97999909/163496462-e01dd346-9605-4e9b-8980-7034fd09e14d.png">
 <img src="https://user-images.githubusercontent.com/97999909/163507922-ba68c521-eba8-40f2-865a-80b56362fd1b.jpg">
 
+#04.28
+- 갤러리 상세 페이지 레이아웃 구성
+- 백엔드 구현 시작
+
